@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="Project OVERSEER Logo" width="800"/>
+</p>
+
 # Project OVERSEER
 
 **The Autonomous Operating Layer // Rose Pine Specialist Console**
